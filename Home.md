@@ -8,4 +8,4 @@ This project is a game engine I have been working on for a while now and I thoug
 
 # How can I use this?
 
-You can see it on this page:
+You can see it on this page: https://github.com/DDev247/Lucid-Game-Engine/wiki/How-To-Use
