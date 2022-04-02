@@ -27,5 +27,5 @@
         data>
         sound>
         sprites>
-        settings.json (paste from [here](https://raw.githubusercontent.com/DDev247/Lucid-Game-Engine/main/settings.json) to your file)
+        settings.json (paste from https://raw.githubusercontent.com/DDev247/Lucid-Game-Engine/main/settings.json to your file)
 ### Then you should be good to go.
