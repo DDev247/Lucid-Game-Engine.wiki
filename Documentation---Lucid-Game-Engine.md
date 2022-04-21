@@ -1,6 +1,6 @@
 # Documentation
 This is the documentation for the Lucid Game Engine. Currently under construction.  
-> I really need to make a template or script to do this for me
+> *I really need to make a template or script to do this for me*
 
 ## LucidGE.Interaction
 Contains all of the important classes.
