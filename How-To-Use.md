@@ -8,7 +8,7 @@
 5. Set your code editor's .exe file (ex. [...]\IDE\devenv.exe) in settings and click save  
 6. Click on your project, and you are done, but! for the first compilation, you need to copy the contents of the folder _COPY_ from the bin folder to your project's compiled folder.
 
-## Manually:
+## Manually (OUTDATED DO NOT USE):
 
 1. Download the wrapper from [here](https://github.com/DDev247/Lucid-Game-Engine/tree/main/LucidWrapper/bin/Debug/net6.0-windows)  
 2. Create a new project in VS using the WPF .NET Core 6.0 template, and add a nuget package called _Newtonsoft.Json_.  
